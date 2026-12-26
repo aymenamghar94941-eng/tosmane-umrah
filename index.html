@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>توسمان سفر | باقات رمضان للعمرة المباركة</title>
+  <meta name="description" content="توسمان سفر — منصة فاخرة لحجز باقات عمرة رمضان المبارك والعمرة الموسمية بأعلى معايير الراحة." />
+
+  <!-- Google Fonts for luxury Arabic typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Multi-layered Celestial Emerald & Gold Background -->
+  <div class="bg-stage" aria-hidden="true">
+    <div class="bg-aurora aurora-1"></div>
+    <div class="bg-aurora aurora-2"></div>
+    <div class="bg-aurora aurora-3"></div>
+    <div class="bg-geometric-pattern"></div>
+    <canvas id="starlight-canvas"></canvas>
+    <div class="bg-vignette"></div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-emblem">
+          <img src="assets/tosmane-logo.jpg" alt="شعار توسمان سفر" class="brand-logo-img" />
+        </span>
+        <span class="brand-text">
+          <strong data-i18n="brandName">توسمان سفر</strong>
+          <small>TOSMANE VOYAGES</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="التنقل الرئيسي">
+        <a href="#packages" data-i18n="navPackages">الباقات</a>
+        <a href="#builder" data-i18n="navBuilder">صمّم رحلتك</a>
+        <a href="#journey" data-i18n="navJourney">مسار الرحلة</a>
+        <a href="#faq" data-i18n="navFaq">أسئلة شائعة</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="اختر اللغة">
+          <button type="button" class="lang-btn active" data-lang="ar">عربي</button>
+          <button type="button" class="lang-btn" data-lang="fr">FR</button>
+        </div>
+        <div class="currency-switch" role="group" aria-label="اختر العملة">
+          <button type="button" class="curr-btn active" data-currency="DZD">دج</button>
+          <button type="button" class="curr-btn" data-currency="SAR">ر.س</button>
+          <button type="button" class="curr-btn" data-currency="USD">$</button>
+        </div>
+        <button type="button" class="btn btn-glass btn-sm" id="nav-add-offer" data-i18n="navAddOffer">
+          + عرض عمرة
+        </button>
+        <button type="button" class="btn btn-gold btn-sm open-booking" data-package="استشارة وحجز سريع" data-i18n="navBookNow">
+          احجز الآن
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="فتح القائمة" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            <span data-i18n="heroBadge">توسمان سفر • موسم رمضان 1447 هـ — الأماكن محدودة</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n-html="heroTitle">
+            عِش روحانية
+            <span class="gold-shimmer">رمضان في الحرمين</span>
+            مع توسمان سفر
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="heroSubtitle">
+            باقات عمرة متكاملة بإطلالات مباشرة على الكعبة المشرفة والمسجد النبوي، رحلات طيران مباشرة، وتأشيرة سريعة مع مرافقة دينية وإدارية على مدار الساعة لتتفرغ للعبادة والطمأنينة.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#packages" class="btn btn-gold btn-lg">
+              <span data-i18n="heroCtaPrimary">استكشف باقات رمضان</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M19 12H5M12 19l-7-7 7-7" />
+              </svg>
+            </a>
+            <a href="#builder" class="btn btn-glass btn-lg" data-i18n="heroCtaSecondary">
+              صمّم باقتك الخاصة
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong data-count="12500">12,500+</strong>
+              <span>معتمر راضٍ</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <strong>50 م</strong>
+              <span>أقرب فنادق للحرم</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <strong>48 ساعة</strong>
+              <span>إصدار التأشيرة</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Showcase Card -->
+        <div class="hero-visual">
+          <div class="sanctuary-card">
+            <div class="sanctuary-glow"></div>
+            <div class="hero-logo-showcase">
+              <img src="assets/tosmane-logo.jpg" alt="TOSMANE VOYAGES — توسمان سفر" />
+              <div class="hero-logo-ar">توسمان سفر</div>
+            </div>
+
+            <div class="sanctuary-card-info">
+              <div class="mini-tag" data-i18n="featuredTag">العرض الأكثر طلباً</div>
+              <h3 data-i18n="featuredTitle">باقة العشر الأواخر الملكية</h3>
+              <p data-i18n="featuredDesc">إقامة 5 نجوم في أبراج الساعة + إفطار وسحور مفتوح + نقل خاص VIP</p>
+              <div class="sanctuary-footer">
+                <div>
+                  <small data-i18n="startingFrom">ابتداءً من</small>
+                  <div class="dynamic-price" data-dzd="345000">345,000 دج</div>
+                </div>
+                <button type="button" class="btn btn-gold btn-sm open-booking" data-package="باقة العشر الأواخر الملكية" data-i18n="bookSeat">
+                  احجز مقعدك
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Highlights Strip -->
+    <section class="features-strip">
+      <div class="container features-grid">
+        <article class="feature-pill">
+          <div class="feature-icon">✦</div>
+          <div>
+            <h3>فنادق مطلة على الحرم</h3>
+            <p>اختيارات موثوقة على بُعد خطوات من صحن المطاف والروضة الشريفة.</p>
+          </div>
+        </article>
+        <article class="feature-pill">
+          <div class="feature-icon">◈</div>
+          <div>
+            <h3>طيران مباشر ومريح</h3>
+            <p>تذاكر ذهاب وعودة بدون توقف مرهق مع استقبال خاص في المطار.</p>
+          </div>
+        </article>
+        <article class="feature-pill">
+          <div class="feature-icon">❖</div>
+          <div>
+            <h3>إشراف ديني وإداري</h3>
+            <p>مرشدون معتمدون لشرح المناسك ومرافقة الوفود طيلة الرحلة.</p>
+          </div>
+        </article>
+        <article class="feature-pill">
+          <div class="feature-icon">✧</div>
+          <div>
+            <h3>دعم متواصل 24/7</h3>
+            <p>فريق ميداني في مكة والمدينة لخدمتك أنت وعائلتك في كل وقت.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="section" id="packages">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="pkgKicker">عروض توسمان سفر — رمضان والمواسم</span>
+          <h2 data-i18n="pkgTitle">اختر الباقة أو أنشئ عرضك الخاص للنشر</h2>
+          <p data-i18n="pkgSubtitle">أسعار شفافة تشمل التأشيرة، الطيران، السكن الفندقي، مع إمكانية إضافة عروض عمرة مخصصة وتجهيزها للنشر في فيسبوك وإنستغرام.</p>
+        </div>
+
+        <!-- Agency Offer Manager Toolbar -->
+        <div class="studio-toolbar">
+          <div class="studio-toolbar-info">
+            <span class="mini-tag" data-i18n="studioTag">إدارة العروض والنشر</span>
+            <strong data-i18n="studioDesc">أضف عروض عمرة جديدة وحوّلها لمنشور وصورة جاهزة لفيسبوك وإنستغرام بضغطة زر</strong>
+          </div>
+          <div class="studio-toolbar-actions">
+            <label class="agency-phone-wrap" title="يظهر في البوستر ومنشور فيسبوك وإنستغرام">
+              <span data-i18n="agencyPhoneLabel">رقم الوكالة:</span>
+              <input type="text" id="agency-phone-input" value="0550 12 34 56" placeholder="رقم الهاتف / واتساب" />
+            </label>
+            <button type="button" class="btn btn-gold btn-sm" id="toolbar-add-offer" data-i18n="addOfferBtn">
+              + أضف عرض عمرة جديد
+            </button>
+            <button type="button" class="btn btn-glass btn-sm" id="toolbar-reset-offers" title="استعادة العروض الافتراضية" data-i18n="resetOffersBtn">
+              استعادة الافتراضي
+            </button>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="تصفية الباقات">
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="filterAll">جميع العروض</button>
+          <button type="button" class="filter-btn" data-filter="ramadan" data-i18n="filterRamadan">عروض رمضان</button>
+          <button type="button" class="filter-btn" data-filter="vip" data-i18n="filterVip">VIP الملكية</button>
+          <button type="button" class="filter-btn" data-filter="last10" data-i18n="filterLast10">العشر الأواخر</button>
+          <button type="button" class="filter-btn" data-filter="seasonal" data-i18n="filterSeasonal">عمرة خارج رمضان</button>
+          <button type="button" class="filter-btn" data-filter="family" data-i18n="filterFamily">العائلية والاقتصادية</button>
+        </div>
+
+        <div class="packages-grid" id="packages-grid"></div>
+      </div>
+    </section>
+
+    <!-- Custom Umrah Builder -->
+    <section class="section" id="builder">
+      <div class="container">
+        <div class="builder-panel">
+          <div class="builder-controls">
+            <span class="section-kicker">حاسبة ذكية فورية</span>
+            <h2>صمّم باقة عمرتك على مقاسك</h2>
+            <p>اختر الفترة، قرب الفندق، ونوع الغرفة لمعرفة التكلفة التقديرية فوراً.</p>
+
+            <div class="control-group">
+              <label for="calc-period">فترة السفر في رمضان</label>
+              <select id="calc-period">
+                <option value="1">النصف الأول من رمضان (15 يوماً)</option>
+                <option value="1.35">العشر الأواخر المباركة (15 يوماً)</option>
+                <option value="1.55">شهر رمضان كاملاً (30 يوماً)</option>
+              </select>
+            </div>
+
+            <div class="control-group">
+              <label for="calc-hotel">مستوى الفندق والقرب من الحرم</label>
+              <select id="calc-hotel">
+                <option value="185000">4 نجوم — 400 متر عن الحرم</option>
+                <option value="245000">5 نجوم — 120 متر عن الحرم</option>
+                <option value="320000">أبراج الساعة VIP — إطلالة مباشرة</option>
+              </select>
+            </div>
+
+            <div class="control-row">
+              <div class="control-group">
+                <label for="calc-room">نوع الغرفة</label>
+                <select id="calc-room">
+                  <option value="1">رباعية (اقتصادية)</option>
+                  <option value="1.15">ثلاثية</option>
+                  <option value="1.32">ثنائية (خاصة)</option>
+                </select>
+              </div>
+
+              <div class="control-group">
+                <label for="calc-travelers">عدد المعتمرين</label>
+                <input type="number" id="calc-travelers" min="1" max="15" value="2" />
+              </div>
+            </div>
+          </div>
+
+          <div class="builder-summary">
+            <div class="summary-badge">ملخص تقديري لرحلتك</div>
+            <div class="summary-total-label">التكلفة الإجمالية التقديرية</div>
+            <div class="summary-total-value" id="calc-total">370,000 دج</div>
+            <div class="summary-per-person" id="calc-per-person">أي 185,000 دج للشخص الواحد</div>
+
+            <ul class="summary-includes">
+              <li>✓ يشمل التأشيرة والطيران المباشر</li>
+              <li>✓ يشمل المزارات في مكة والمدينة</li>
+              <li>✓ إمكانية الدفع على دفعتين قبل السفر</li>
+            </ul>
+
+            <button type="button" class="btn btn-gold full-width" id="book-custom-btn">
+              أرسل هذا التصميم للحجز
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Spiritual Journey Timeline -->
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">من التسجيل إلى العودة بالسلامة</span>
+          <h2>كيفاش تنظم رحلتك معانا في 4 خطوات؟</h2>
+        </div>
+
+        <div class="timeline-grid">
+          <article class="timeline-card">
+            <span class="step-num">01</span>
+            <h3>اختر الباقة والتسجيل</h3>
+            <p>أرسل جواز السفر عبر المنصة أو في مقر الوكالة خلال دقائق مع حجز مقعدك فوراً.</p>
+          </article>
+          <article class="timeline-card">
+            <span class="step-num">02</span>
+            <h3>التأشيرة والتذاكر</h3>
+            <p>ننهي لك إجراءات التأشيرة وتأكيد تذكرة الطيران والفندق خلال 48 ساعة فقط.</p>
+          </article>
+          <article class="timeline-card">
+            <span class="step-num">03</span>
+            <h3>اللقاء التحضيري</h3>
+            <p>جلسة توجيهية لشرح مناسك العمرة، تسليم الحقائب، والتعريف بالمرشد المرافق.</p>
+          </article>
+          <article class="timeline-card">
+            <span class="step-num">04</span>
+            <h3>السفر والمرافقة</h3>
+            <p>استقبال خاص في المطار، نقل مريح للحرمين، وخدمة ميدانية مستمرة حتى العودة.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+      <div class="container faq-container">
+        <div class="section-head">
+          <span class="section-kicker">إجابات واضحة</span>
+          <h2>الأسئلة الأكثر شيوعاً</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>ما هي الوثائق المطلوبة للتسجيل في عمرة رمضان؟</summary>
+            <p>جواز سفر بيومتري صالح لمدة لا تقل عن 6 أشهر من تاريخ السفر، وصورتان شمسيتان بخلفية بيضاء. نحن نتكفل بباقي الإجراءات والتأشيرة الإلكترونية.</p>
+          </details>
+          <details class="faq-item">
+            <summary>هل الأسعار تشمل تذاكر الطيران والتنقلات الداخلية؟</summary>
+            <p>نعم، جميع الباقات تشمل تذاكر الطيران ذهاباً وإياباً، التأشيرة، الإقامة الفندقية، والنقل بين جدة ومكة والمدينة بحافلات مكيفة حديثة أو قطار الحرمين.</p>
+          </details>
+          <details class="faq-item">
+            <summary>هل يوجد خصم للعائلات أو المجموعات؟</summary>
+            <p>نعم، نوفر تخفيضات خاصة للعائلات من 4 أفراد فأكثر، كما نوفر أسعاراً خاصة للأطفال والرضع.</p>
+          </details>
+          <details class="faq-item">
+            <summary>هل يمكن تعديل موعد السفر أو ترقية الغرفة بعد الحجز؟</summary>
+            <p>يمكن التعديل أو الترقية حسب التوفر قبل موعد الرحلة بـ 14 يوماً على الأقل بكل مرونة.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-wrap">
+        <span class="brand-emblem brand-emblem-sm">
+          <img src="assets/tosmane-logo.jpg" alt="توسمان سفر" class="brand-logo-img" />
+        </span>
+        <div>
+          <strong class="footer-brand" data-i18n="footerBrand">توسمان سفر — TOSMANE VOYAGES</strong>
+          <p data-i18n="footerDesc">رحلات عمرة وسياحة منظمة بأعلى معايير الراحة والمرافقة.</p>
+        </div>
+      </div>
+      <div class="footer-meta">
+        <span data-i18n="footerHours">خدمة العملاء: يومياً 09:00 – 22:00</span>
+        <span>•</span>
+        <span data-i18n="footerCities">مكة المكرمة • المدينة المنورة</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Booking Modal -->
+  <div class="modal-backdrop" id="booking-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modal-close" aria-label="إغلاق">✕</button>
+      <div class="modal-head">
+        <span class="mini-tag">حجز أولي مجاني</span>
+        <h3 id="modal-title">تأكيد طلب باقة العمرة</h3>
+        <p>املأ بياناتك وسيتصل بك مستشار السفر لتأكيد التواريخ والمقاعد.</p>
+      </div>
+
+      <form id="booking-form" class="booking-form">
+        <div class="control-group">
+          <label for="booking-package">الباقة المختارة</label>
+          <input type="text" id="booking-package" readonly />
+        </div>
+        <div class="control-group">
+          <label for="booking-name">الاسم الكامل</label>
+          <input type="text" id="booking-name" placeholder="مثال: أحمد بن علي" required />
+        </div>
+        <div class="control-group">
+          <label for="booking-phone">رقم الهاتف / واتساب</label>
+          <input type="tel" id="booking-phone" placeholder="0550 00 00 00" required />
+        </div>
+        <div class="control-group">
+          <label for="booking-notes">ملاحظات إضافية (اختياري)</label>
+          <textarea id="booking-notes" rows="2" placeholder="عدد الأشخاص، المدينة، أو طلب خاص..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold full-width">تأكيد الطلب الآن</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Offer Create / Edit Modal -->
+  <div class="modal-backdrop" id="offer-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="offer-modal-title">
+    <div class="modal-card modal-card-wide">
+      <button type="button" class="modal-close" id="offer-modal-close" aria-label="إغلاق">✕</button>
+      <div class="modal-head">
+        <span class="mini-tag">تخصيص عرض عمرة</span>
+        <h3 id="offer-modal-title">إضافة عرض عمرة جديد</h3>
+        <p>أدخل تفاصيل الباقة وسيتم حفظها في المنصة فوراً مع إمكانية توليد منشور وبوستر فيسبوك وإنستغرام.</p>
+      </div>
+
+      <form id="offer-form" class="booking-form">
+        <input type="hidden" id="offer-id" />
+        <div class="control-row">
+          <div class="control-group">
+            <label for="offer-title">اسم العرض / الباقة</label>
+            <input type="text" id="offer-title" placeholder="مثال: عمرة شوال المميزة" required />
+          </div>
+          <div class="control-group">
+            <label for="offer-tier">وسم العرض (الشارة)</label>
+            <input type="text" id="offer-tier" placeholder="مثال: شوال / رمضان / VIP" required />
+          </div>
+        </div>
+
+        <div class="control-row">
+          <div class="control-group">
+            <label for="offer-category">تصنيف العرض</label>
+            <select id="offer-category">
+              <option value="ramadan family">عمرة رمضان — عائلية / اقتصادية</option>
+              <option value="ramadan vip last10">عمرة رمضان — VIP / العشر الأواخر</option>
+              <option value="seasonal family">عمرة بعد رمضان (شوال / شعبان / موسمية)</option>
+              <option value="seasonal vip">عمرة موسمية VIP</option>
+            </select>
+          </div>
+          <div class="control-group">
+            <label for="offer-duration">مدة الرحلة</label>
+            <input type="text" id="offer-duration" placeholder="مثال: 15 يوماً" required />
+          </div>
+        </div>
+
+        <div class="control-group">
+          <label for="offer-hotel">الفندق والقرب من الحرم</label>
+          <input type="text" id="offer-hotel" placeholder="مثال: فندق 5 نجوم — 150 متر عن الحرم المكي" required />
+        </div>
+
+        <div class="control-row">
+          <div class="control-group">
+            <label for="offer-price">السعر الأساسي (دج)</label>
+            <input type="number" id="offer-price" min="10000" step="1000" placeholder="215000" required />
+          </div>
+          <div class="control-group">
+            <label for="offer-room">تفصيل الغرفة</label>
+            <input type="text" id="offer-room" value="/ للشخص (غرفة رباعية)" required />
+          </div>
+        </div>
+
+        <div class="control-group">
+          <label for="offer-features">المزايا (اكتب كل ميزة في سطر جديد)</label>
+          <textarea id="offer-features" rows="4" placeholder="تأشيرة العمرة الإلكترونية + التأمين&#10;طيران مباشر ذهاباً وإياباً&#10;مزارات مكة والمدينة&#10;وجبتي إفطار وسحور"></textarea>
+        </div>
+
+        <label class="checkbox-row">
+          <input type="checkbox" id="offer-featured" />
+          <span>تمييز هذا العرض بإطار ذهبي ("عرض مميز")</span>
+        </label>
+
+        <button type="submit" class="btn btn-gold full-width">حفظ العرض في المنصة</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Facebook & Instagram Social Publisher Modal -->
+  <div class="modal-backdrop" id="social-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="social-modal-title">
+    <div class="modal-card modal-card-studio">
+      <button type="button" class="modal-close" id="social-modal-close" aria-label="إغلاق">✕</button>
+      <div class="modal-head">
+        <span class="mini-tag" data-i18n="socialTag">استوديو فيسبوك وإنستغرام — توسمان سفر</span>
+        <h3 id="social-modal-title" data-i18n="socialTitle">تجهيز العرض للنشر على السوشيال ميديا</h3>
+        <p data-i18n="socialDesc">حمّل بوستر عالي الدقة وانسخ النص الاحترافي ورابط العرض المباشر.</p>
+      </div>
+
+      <div class="social-studio-grid">
+        <div class="poster-column">
+          <div class="poster-format-bar">
+            <button type="button" class="filter-btn active" data-format="square">بوست مربع (1080×1080)</button>
+            <button type="button" class="filter-btn" data-format="story">ستوري (1080×1920)</button>
+          </div>
+          <div class="poster-preview-wrap">
+            <canvas id="poster-canvas" width="1080" height="1080"></canvas>
+          </div>
+          <button type="button" class="btn btn-gold full-width" id="download-poster-btn">
+            تحميل صورة البوستر (PNG)
+          </button>
+        </div>
+
+        <div class="caption-column">
+          <div class="control-group">
+            <label for="social-caption">نص المنشور لفيسبوك وإنستغرام</label>
+            <textarea id="social-caption" rows="12"></textarea>
+          </div>
+
+          <div class="control-group">
+            <label for="social-link">الرابط المباشر للعرض (ضعه في المنشور أو البايو)</label>
+            <input type="text" id="social-link" readonly />
+          </div>
+
+          <div class="studio-btn-row">
+            <button type="button" class="btn btn-gold" id="copy-caption-btn">نسخ المنشور كاملاً</button>
+            <button type="button" class="btn btn-glass" id="copy-link-btn">نسخ رابط العرض</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
